@@ -56,6 +56,8 @@ I write up what I find on [OpenDoors](https://opendoors.wtf/).
 
 ### About
 
+I code most days. My GitHub shows activity on over 300 days in 2026.
+
 **Interests** · LLM gateways, coding agents, MCP, browser automation, reverse engineering, Windows internals ([my starred repos, sorted](https://github.com/vibheksoni?tab=stars))<br>
 **Stack** · Go, Python, Rust, C, PostgreSQL, Redis, FastAPI, Gin, Docker, Linux<br>
 **Security** · reverse engineering, protocol analysis, network scanning<br>
