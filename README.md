@@ -57,6 +57,7 @@ I write up what I find on [OpenDoors](https://opendoors.wtf/).
 
 ### About
 
+**Interests** · LLM gateways, coding agents, MCP, browser automation, reverse engineering, Windows internals ([my starred repos, sorted](https://github.com/vibheksoni?tab=stars))<br>
 **Stack** · Go, Python, Rust, C, PostgreSQL, Redis, FastAPI, Gin, Docker, Linux<br>
 **Security** · reverse engineering, protocol analysis, network scanning<br>
 **Education** · B.S. Computer Science, WGU, 2026 · [ITIL 4](https://badges.peoplecert.org/Badge/en/2/3CCF0E54-7F7F-40A5-A9AC-BF1FB204B1AA) · [Linux Essentials](https://www.credly.com/badges/60d6cd3d-fbda-4552-8f37-b6ea79a85471) · [Cisco Cybersecurity](https://www.credly.com/badges/6b8b3185-bd04-405e-92ca-134c70312e95)
