@@ -37,10 +37,9 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 <details>
 <summary>Older projects</summary>
 
-- [axiomtrade-rs](https://github.com/vibheksoni/axiomtrade-rs) · async trading API SDK · Rust
+- [axiomtrade-rs](https://github.com/vibheksoni/axiomtrade-rs) · async trading API SDK, no longer maintained · Rust
 - [VerbalCodeAI](https://github.com/vibheksoni/VerbalCodeAi) · local code search · Python
 - [quickcontext](https://github.com/vibheksoni/quickcontext) · code context engine · Rust, Python
-- [pypi-query-mcp-server](https://github.com/vibheksoni/pypi-query-mcp-server) · PyPI lookups over MCP · Python
 - [crawl](https://github.com/vibheksoni/crawl) · web search, fetch and screenshots · Python
 - [Stock Assist](https://github.com/vibheksoni/stock-assist) · AI stock research app, 46 users · Flask
 - [reversing-utils](https://github.com/vibheksoni/reversing-utils) · reverse engineering helpers
