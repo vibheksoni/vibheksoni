@@ -9,7 +9,7 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 <td width="50%" valign="top">
 <a href="https://freetheai.org/stats"><img src="assets/freetheai-rankings.png" alt="FreeTheAI rankings page, a stacked bar chart of each day's tokens split by model, December 17 to 22, 2026"></a>
 <h3><a href="https://freetheai.org/">FreeTheAI</a></h3>
-<p>A free AI API and model marketplace behind one OpenAI-compatible endpoint. I built and run the Go gateway, from accounts and billing to rate limits and abuse controls.</p>
+<p>An AI API marketplace behind one OpenAI-compatible endpoint. I built and run the Go gateway, from accounts and billing to rate limits and abuse controls.</p>
 <p>Over 248 billion tokens and 8.3 million requests served (<a href="https://freetheai.org/stats">stats</a>), with over 21,000 people in the <a href="https://discord.gg/secrets">Discord</a>.</p>
 <p><sub>Go · PostgreSQL · Redis</sub></p>
 </td>
