@@ -13,19 +13,22 @@ Backend engineer in New York building API infrastructure and security tools. Ope
   <img src="assets/freetheai-request-light.png" width="100%" alt="How a request moves through FreeTheAI at api.freetheai.org/v1: clients such as OpenAI SDKs, Claude Code and agents call the gateway, which handles keys, credits, rate limits and abuse checks. The router picks the model by price or speed and sends the request to the free model pool or marketplace sellers. The gateway keeps accounts and the ledger in PostgreSQL and limits and request state in Redis.">
 </picture>
 
-## Work
+## stealth-browser-mcp
 
-- [stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) · lets AI agents drive a real Chrome browser · 3,400+ stars
+[stealth-browser-mcp](https://github.com/vibheksoni/stealth-browser-mcp) lets AI agents drive a real Chrome browser over MCP. They can navigate, hook network requests, pull out page elements and clone a UI. It is written in Python and has over 3,400 stars, with code merged from ten outside contributors. I wrote up [how I built it](https://opendoors.wtf/blog/stealth-browser-mcp/).
+
+## Other work
+
 - [GoonPAI](https://goonpai.chat/) · roleplay chat site on the FreeTheAI API · Go, Nuxt
 - [secrets.wtf](https://secrets.wtf/) · 181 exposed Ollama and LM Studio servers and how to fix them
 - [UniClaudeProxy](https://github.com/vibheksoni/UniClaudeProxy) · Claude Code on OpenAI, Gemini, DeepSeek and Ollama
 - [UniSessions](https://github.com/vibheksoni/session-export) · moves chat sessions between Claude Code, Codex and other coding agents
 - [unbuned](https://github.com/vibheksoni/unbuned) · pulls the JavaScript back out of Bun executables
+- [t3router](https://github.com/vibheksoni/t3router) · t3.chat models from the terminal · Rust
 
 <details>
 <summary>More</summary>
 
-- [t3router](https://github.com/vibheksoni/t3router) · multi-model chat in the terminal · Rust
 - [axiomtrade-rs](https://github.com/vibheksoni/axiomtrade-rs) · async trading API SDK · Rust
 - [VerbalCodeAI](https://github.com/vibheksoni/VerbalCodeAi) · local code search · Python
 - [quickcontext](https://github.com/vibheksoni/quickcontext) · code context engine · Rust, Python
@@ -34,7 +37,6 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 - [Stock Assist](https://github.com/vibheksoni/stock-assist) · AI stock research app, 46 users · Flask
 - [reversing-utils](https://github.com/vibheksoni/reversing-utils) · reverse engineering helpers
 - [dma-spoofer](https://github.com/vibheksoni/dma-spoofer) · Windows hardware ID research · Rust
-- [ferrox](https://github.com/vibheksoni/ferrox) · infostealer proof of concept · Rust
 
 </details>
 
@@ -43,7 +45,6 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 I write up what I find on [OpenDoors](https://opendoors.wtf/).
 
 - [Keeping a free AI API fair at 246 billion tokens](https://opendoors.wtf/blog/keeping-a-free-ai-api-fair/)
-- [How I built stealth-browser-mcp](https://opendoors.wtf/blog/stealth-browser-mcp/)
 - [Taking apart Bun executables with unbuned](https://opendoors.wtf/blog/unbuned-bun-executables/)
 
 ## About
