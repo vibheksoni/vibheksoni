@@ -14,9 +14,9 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 <p><sub>Go · PostgreSQL · Redis</sub></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/vibheksoni/stealth-browser-mcp"><img src="assets/stealth-browser-hook.png" alt="Claude Code using stealth-browser-mcp to block google.com with a network hook, with Chrome showing the page as blocked"></a>
+<a href="https://github.com/vibheksoni/stealth-browser-mcp"><img src="assets/stealth-browser-mcp.png" alt="stealth-browser-mcp logo, a blue ghost inside a browser window"></a>
 <h3><a href="https://github.com/vibheksoni/stealth-browser-mcp">stealth-browser-mcp</a></h3>
-<p>Lets AI agents drive a real Chrome browser. In this shot the agent hooked the network, blocked google.com, then checked its own work.</p>
+<p>Lets AI agents drive a real Chrome browser over MCP. They can navigate pages, hook network requests, pull out page elements and clone a UI.</p>
 <p>Over 3,400 stars, with code merged from ten outside contributors. I wrote up <a href="https://opendoors.wtf/blog/stealth-browser-mcp/">how I built it</a>.</p>
 <p><sub>Python · MCP · Chrome DevTools Protocol</sub></p>
 </td>
