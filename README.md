@@ -1,6 +1,6 @@
 # Vibhek Soni
 
-Backend engineer in New York building API infrastructure and security tools. Open to backend, AI infrastructure and security roles.
+I build LLM gateways and tools for AI agents, mostly in Python and Go. Backend engineer in New York, open to backend, AI infrastructure and security roles.
 
 [vibheksoni.com](https://vibheksoni.com/) · [vibheksoni@engineer.com](mailto:vibheksoni@engineer.com) · [LinkedIn](https://www.linkedin.com/in/vibheksoni/) · [X](https://x.com/ImVibhek)
 
@@ -9,8 +9,8 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 <td width="50%" valign="top">
 <a href="https://freetheai.org/stats"><img src="assets/freetheai-rankings.png" alt="FreeTheAI rankings page, a stacked bar chart of each day's tokens split by model, December 17 to 22, 2026"></a>
 <h3><a href="https://freetheai.org/">FreeTheAI</a></h3>
-<p>An AI API marketplace behind one OpenAI-compatible endpoint. I built and run the Go gateway, from accounts and billing to rate limits and abuse controls.</p>
-<p>Over 248 billion tokens and 8.3 million requests served (<a href="https://freetheai.org/stats">stats</a>), with over 21,000 people in the <a href="https://discord.gg/secrets">Discord</a>.</p>
+<p>An AI API marketplace behind one OpenAI-compatible endpoint. I built and run the Go gateway. It holds funds before each model call and settles to real usage after, so a failed call costs the user nothing.</p>
+<p>Over 248 billion tokens and 8.4 million requests served (<a href="https://freetheai.org/stats">stats</a>), with over 21,000 people in the <a href="https://discord.gg/secrets">Discord</a>.</p>
 <p><sub>Go · PostgreSQL · Redis</sub></p>
 </td>
 <td width="50%" valign="top">
@@ -27,31 +27,18 @@ Backend engineer in New York building API infrastructure and security tools. Ope
 
 | Project | What it does |
 | :-- | :-- |
-| [GoonPAI](https://goonpai.chat/) | Roleplay chat site on the FreeTheAI API · Go, Nuxt |
-| [secrets.wtf](https://secrets.wtf/) | Lists 181 exposed Ollama and LM Studio servers and how to fix them · JavaScript |
+| [unbuned](https://github.com/vibheksoni/unbuned) | Recovers the JavaScript from Bun executables · Python |
 | [UniClaudeProxy](https://github.com/vibheksoni/UniClaudeProxy) | Runs Claude Code on OpenAI, Gemini, DeepSeek and Ollama · Python |
-| [UniSessions](https://github.com/vibheksoni/session-export) | Moves chat sessions between Claude Code, Codex and other coding agents · Python |
-| [unbuned](https://github.com/vibheksoni/unbuned) | Pulls the JavaScript back out of Bun executables · Python |
+| [UniSessions](https://github.com/vibheksoni/session-export) | Moves sessions between Claude Code, Codex and other coding agents · Python |
 | [t3router](https://github.com/vibheksoni/t3router) | Uses t3.chat models from the terminal · Rust |
-
-<details>
-<summary>Older projects</summary>
-
-- [axiomtrade-rs](https://github.com/vibheksoni/axiomtrade-rs) · async trading API SDK, no longer maintained · Rust
-- [VerbalCodeAI](https://github.com/vibheksoni/VerbalCodeAi) · local code search · Python
-- [quickcontext](https://github.com/vibheksoni/quickcontext) · code context engine · Rust, Python
-- [crawl](https://github.com/vibheksoni/crawl) · web search, fetch and screenshots · Python
-- [Stock Assist](https://github.com/vibheksoni/stock-assist) · AI stock research app, 46 users · Flask
-- [reversing-utils](https://github.com/vibheksoni/reversing-utils) · reverse engineering helpers
-- [dma-spoofer](https://github.com/vibheksoni/dma-spoofer) · Windows hardware ID research · Rust
-
-</details>
+| [GoonPAI](https://goonpai.chat/) | Roleplay chat site on the FreeTheAI API · Go, Nuxt |
+| [secrets.wtf](https://secrets.wtf/) | Index of 181 Ollama and LM Studio servers found open to the internet · JavaScript |
 
 ### Writing
 
 I write up what I find on [OpenDoors](https://opendoors.wtf/).
 
-- [Keeping a free AI API fair at 246 billion tokens](https://opendoors.wtf/blog/keeping-a-free-ai-api-fair/)
+- [Keeping FreeTheAI fair at 246 billion tokens](https://opendoors.wtf/blog/keeping-a-free-ai-api-fair/)
 - [Taking apart Bun executables with unbuned](https://opendoors.wtf/blog/unbuned-bun-executables/)
 
 ### About
@@ -59,7 +46,7 @@ I write up what I find on [OpenDoors](https://opendoors.wtf/).
 I code most days. My GitHub shows activity on over 300 days in 2026.
 
 **Interests** · LLM gateways, coding agents, MCP, browser automation, reverse engineering, Windows internals ([my starred repos, sorted](https://github.com/vibheksoni?tab=stars))<br>
-**Stack** · Go, Python, Rust, C, PostgreSQL, Redis, FastAPI, Gin, Docker, Linux<br>
+**Stack** · Python, Go, Rust, C, PostgreSQL, Redis, FastAPI, Gin, Docker, Linux<br>
 **Security** · reverse engineering, protocol analysis, network scanning<br>
 **Education** · B.S. Computer Science, WGU, 2026 · [ITIL 4](https://badges.peoplecert.org/Badge/en/2/3CCF0E54-7F7F-40A5-A9AC-BF1FB204B1AA) · [Linux Essentials](https://www.credly.com/badges/60d6cd3d-fbda-4552-8f37-b6ea79a85471) · [Cisco Cybersecurity](https://www.credly.com/badges/6b8b3185-bd04-405e-92ca-134c70312e95)
 
